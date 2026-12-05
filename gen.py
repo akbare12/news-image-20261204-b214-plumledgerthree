@@ -181,8 +181,8 @@ txt(20, 118, "4 DECEMBER 2026", fblack(52), (255, 255, 255))
 txt(20, 176, "41 STORIES · 13 LEADS · 28 ALSO · ONE DAY, CHECKED", fb(19), SKY)
 txt(20, 200, "World news of Friday 4 Dec 2026 only — dates on every card", fr(17), CREAM)
 # map panel
-rect(548, 0, 1024, 232, (214, 232, 228))
-txt(562, 6, "WHERE IT HAPPENED — pins = story numbers", fb(16), PLUM)
+rect(548, 0, 1024, 232, TEAL)
+txt(562, 6, "WHERE IT HAPPENED — pins = story numbers", fb(16), CREAM)
 # schematic continents (original blobs)
 land = [(575,70),(640,48),(700,62),(712,105),(672,150),(640,196),(612,150),(585,112)]
 d.polygon(land, fill=SAND, outline=TEAL)
@@ -196,7 +196,7 @@ pins = {"7":(625,92),"10":(648,108),"6":(748,72),"3":(782,78),"2":(812,66),
 for n, (px, py) in pins.items():
     d.ellipse([px-11, py-11, px+11, py+11], fill=RED, outline=(255,255,255), width=2)
     txt(px, py-8, n, fb(13), (255,255,255), "ma")
-txt(562, 206, "1 Papua · 2 Sarov · 3 Ukraine · 4 Gaza · 5 Hormuz · 6 Moscow/Paris · 7+10 USA · 8 India", fr(13), INK)
+txt(562, 206, "1 Papua · 2 Sarov · 3 Ukraine · 4 Gaza · 5 Hormuz · 6 Moscow/Paris · 7+10 USA · 8 India", fr(13), CREAM)
 
 # ---------- ALSO AT TOP: 14-41, four ledger columns ----------
 rect(0, 232, 1024, 448, PLUM)
